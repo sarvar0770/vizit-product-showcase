@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowDown, ChevronRight } from "lucide-react";
-import vizitProduct from "@/assets/vizit-product.jpg";
+import vizitProduct from "@/assets/vizit-product-nobg.png";
 import { MagneticButton, Counter } from "./animations";
 
 const stats = [
