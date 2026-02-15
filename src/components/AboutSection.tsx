@@ -1,4 +1,7 @@
 import { Droplets, Leaf, Sparkles, Shield, Zap } from "lucide-react";
+import vizitMohito from "@/assets/vizit-mohito.jpg";
+import vizitTarhun from "@/assets/vizit-tarhun.jpg";
+import vizitBuratino from "@/assets/vizit-buratino.jpg";
 
 const advantages = [
   {
@@ -77,10 +80,10 @@ const AboutSection = () => {
                 ))}
               </ul>
             </div>
-            <div className="flex justify-center">
-              <div className="w-full max-w-sm aspect-square rounded-2xl hero-gradient flex items-center justify-center">
-                <span className="font-display text-6xl font-black text-primary-foreground/20">В</span>
-              </div>
+            <div className="flex justify-center gap-4">
+              <img src={vizitBuratino} alt="Визит Буратино" className="h-64 object-contain drop-shadow-lg" />
+              <img src={vizitTarhun} alt="Визит Тархун" className="h-64 object-contain drop-shadow-lg" />
+              <img src={vizitMohito} alt="Визит Мохито" className="h-64 object-contain drop-shadow-lg" />
             </div>
           </div>
         </div>
